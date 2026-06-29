@@ -1,0 +1,74 @@
+site_name: Computational Modeling Workbook
+site_description: A student-friendly workbook for descriptive statistics, MFDFA, RQA, and perception-action interpretation.
+site_author: Research Workbook Team
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+
+nav:
+  - Start Here: index.md
+  - Project Overview:
+      - Project Blueprint: project-blueprint.md
+      - Delivery and Navigation Plan: delivery-navigation-plan.md
+  - Foundations:
+      - Perception-Action Framework: foundations/perception-action-framework.md
+      - Time-Series Thinking: foundations/time-series-thinking.md
+      - Why Nonlinear Methods: foundations/why-nonlinear-methods.md
+  - Method Guides:
+      - Descriptive Statistics: methods/descriptive-statistics.md
+      - MFDFA: methods/mfdfa.md
+      - RQA: methods/rqa.md
+      - Integrated Interpretation: methods/integrated-interpretation.md
+      - Unified Analysis Framework: methods/unified-analysis-framework.md
+  - Step-by-Step Workbook:
+      - Data Dictionary Template: workbook/data-dictionary-template.md
+      - Preprocessing Checklist: workbook/preprocessing-checklist.md
+      - Descriptives Workflow: workbook/descriptives-workflow.md
+      - MFDFA Workflow: workbook/mfdfa-workflow.md
+      - RQA Workflow: workbook/rqa-workflow.md
+      - Reporting Templates: workbook/reporting-templates.md
+  - Visual Aids:
+      - Perception-Action Visual: visuals/perception-action-visual.md
+      - Perception-Action Figure Guide: visuals/perception-action-figure-guide.md
+      - All-Methods Visual: visuals/all-methods-visual.md
+      - Descriptive Statistics Visual: visuals/descriptive-statistics-visual.md
+      - MFDFA Visual: visuals/mfdfa-visual.md
+      - RQA Visual: visuals/rqa-visual.md
+  - References:
+      - Citation Notes: references/citation-notes.md
+      - References BibTeX: references/references-bib.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - https://unpkg.com/mermaid@10/dist/mermaid.min.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+plugins:
+  - search
+
