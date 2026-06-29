@@ -12,7 +12,7 @@ Instead of:
 stimulus -> perception -> decision -> response
 ```
 
-the workbook uses:
+this guide uses:
 
 ```text
 task constraints <-> information <-> movement <-> action <-> response
@@ -119,11 +119,11 @@ Responses also feed back into the task, especially when there is feedback, trial
 | MFDFA | Describes how behavioral fluctuations are organized across time scales |
 | RQA | Describes how the behavioral system revisits, repeats, or stabilizes states |
 
-## Teaching Use
+## How To Use This Figure
 
 Use the figure before introducing the methods.
 
-Recommended teaching sequence:
+Recommended reading sequence:
 
 1. Show the perception-action loop.
 2. Ask what can be observed from the task.
@@ -140,4 +140,3 @@ Recommended teaching sequence:
 The figure is a conceptual model, not a causal proof.
 
 It helps organize interpretation, but it does not show that a specific movement caused a specific perceptual or cognitive state.
-

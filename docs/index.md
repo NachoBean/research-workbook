@@ -1,18 +1,18 @@
-# Computational Modeling Workbook
+# Behavioral Dynamics Methods Guide
 
-Welcome. This workbook teaches a reproducible way to analyze behavioral task data using descriptive statistics, multifractal detrended fluctuation analysis (MFDFA), recurrence quantification analysis (RQA), and a perception-action framework.
+This guide explains how behavioral task data can be analyzed as a time-evolving process. It focuses on descriptive statistics, multifractal detrended fluctuation analysis (MFDFA), recurrence quantification analysis (RQA), and perception-action interpretation.
 
-It is designed to be point-and-click friendly for students, teaching assistants, and research assistants.
+The goal is to make these methods understandable without assuming prior expertise in nonlinear dynamics, advanced statistics, or computational modeling.
 
-## How To Use This Site
+## Where To Begin
 
-Start here:
+Recommended path:
 
-1. Read the **Perception-Action Framework** to understand the scientific model.
-2. Read the **Unified Analysis Framework** to understand how the methods fit together.
-3. Use the **Step-by-Step Workbook** pages when preparing data or running analyses.
-4. Use the **Visual Aids** pages when teaching or explaining the methods.
-5. Use the **Reporting Templates** when writing methods, results, or discussion sections.
+1. Start with **Foundations** to understand behavior as a perception-action process.
+2. Open **Method Guides** for conceptual and mathematical explanations of each analysis.
+3. Use **Analysis Workflows** when preparing data or documenting analysis decisions.
+4. Use **Visual Aids** for diagrams of the full framework and individual methods.
+5. Use **Reporting Templates** for cautious methods and results language.
 
 ## The Main Idea
 
@@ -25,13 +25,12 @@ Behavior during a task can be studied at several levels.
 | State structure | RQA | How did the system revisit, stabilize, or transition between states? |
 | Theory | Perception-action framework | How does observed behavior reflect engagement with task constraints over time? |
 
-## For Nontechnical Readers
+## For New Readers
 
-You do not need to understand programming to begin.
+You do not need to understand programming to use the conceptual sections.
 
-Use the navigation on the left, read the conceptual pages first, then open the workflow pages when you are ready to plug in data columns or document analysis decisions.
+Use the navigation on the left. The conceptual pages explain what each method means; the workflow pages help organize data and analysis choices.
 
-## Current Build Note
+## Central Claim
 
-This site is generated from the workbook files in `D:\ResearchWorkbook`. The source workbook remains editable as Markdown, while this website provides a student-facing navigation layer.
-
+Observed behavior is not only an outcome of a task. Response times, eye movements, and body movements can be treated as traces of how a person remains coupled to task constraints over time.

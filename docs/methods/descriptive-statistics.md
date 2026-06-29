@@ -4,7 +4,7 @@
 
 Descriptive statistics are the first layer of behavioral analysis. They summarize what is present in the data before we make stronger claims about temporal organization, nonlinear structure, or perception-action dynamics.
 
-In this workbook, descriptive statistics answer:
+In this guide, descriptive statistics answer:
 
 > What happened overall, how much did it vary, and what does the distribution look like?
 
@@ -158,7 +158,7 @@ Limitations:
 - assumes spread around the mean is meaningful,
 - does not say whether variability is temporally organized.
 
-Important teaching point:
+Important point:
 
 > A high standard deviation tells us that values are spread out. It does not tell us whether that spread is random, rhythmic, bursty, recurrent, or scale-structured.
 
@@ -510,4 +510,3 @@ MFDFA and RQA ask what happens when temporal order is kept.
 The bridge is:
 
 > Once we know the amount, spread, and distribution of behavior, we can ask whether that behavior is organized across time scales or recurrent states.
-

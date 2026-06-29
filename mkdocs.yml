@@ -1,6 +1,6 @@
-site_name: Computational Modeling Workbook
-site_description: A student-friendly workbook for descriptive statistics, MFDFA, RQA, and perception-action interpretation.
-site_author: Research Workbook Team
+site_name: Behavioral Dynamics Methods Guide
+site_description: An accessible guide to descriptive statistics, MFDFA, RQA, and perception-action interpretation.
+site_author: Behavioral Dynamics Methods Guide
 
 theme:
   name: material
@@ -18,9 +18,6 @@ theme:
 
 nav:
   - Start Here: index.md
-  - Project Overview:
-      - Project Blueprint: project-blueprint.md
-      - Delivery and Navigation Plan: delivery-navigation-plan.md
   - Foundations:
       - Perception-Action Framework: foundations/perception-action-framework.md
       - Time-Series Thinking: foundations/time-series-thinking.md
@@ -31,7 +28,7 @@ nav:
       - RQA: methods/rqa.md
       - Integrated Interpretation: methods/integrated-interpretation.md
       - Unified Analysis Framework: methods/unified-analysis-framework.md
-  - Step-by-Step Workbook:
+  - Analysis Workflows:
       - Data Dictionary Template: workbook/data-dictionary-template.md
       - Preprocessing Checklist: workbook/preprocessing-checklist.md
       - Descriptives Workflow: workbook/descriptives-workflow.md
@@ -47,7 +44,6 @@ nav:
       - RQA Visual: visuals/rqa-visual.md
   - References:
       - Citation Notes: references/citation-notes.md
-      - References BibTeX: references/references-bib.md
 
 markdown_extensions:
   - admonition
@@ -71,4 +67,3 @@ extra_javascript:
 
 plugins:
   - search
-

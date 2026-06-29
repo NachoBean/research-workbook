@@ -4,7 +4,7 @@
 
 Multifractal detrended fluctuation analysis, or MFDFA, is used to study how fluctuations in a time series are organized across time scales.
 
-In this workbook, MFDFA answers:
+In this guide, MFDFA answers:
 
 > Are behavioral fluctuations organized by one relatively uniform scaling pattern, or do small, typical, and large fluctuations follow different scaling rules?
 
@@ -596,7 +596,7 @@ Warning:
 
 The q-range determines how strongly small and large fluctuations are weighted.
 
-Common teaching range:
+Common starting range:
 
 ```text
 q = -5 to +5
@@ -724,11 +724,10 @@ Body-movement:
 
 ## Interpretation Summary
 
-Use this short version for teaching:
+Short version:
 
 > MFDFA asks whether small, typical, and large fluctuations in behavior scale the same way across time. If they do, the signal is more monofractal-like. If they do not, the signal is more multifractal-like.
 
 Use this thesis-ready version:
 
 > MFDFA extends descriptive analysis by preserving temporal order and estimating how detrended behavioral fluctuations scale across multiple time windows and q-moments. This allows the analyst to evaluate whether behavioral variability is governed by a relatively uniform scaling pattern or by heterogeneous scaling across small and large fluctuations.
-

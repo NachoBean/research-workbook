@@ -233,7 +233,7 @@ Better:
 
 ## A Recommended Interpretation Sequence
 
-When writing results or teaching someone to interpret outputs, use this order:
+When writing results or interpreting outputs, use this order:
 
 1. Start with data quality and preprocessing.
 2. Describe the signal and task context.
@@ -284,4 +284,3 @@ The simplest version:
 The thesis-ready version:
 
 > Together, descriptive statistics, MFDFA, and RQA provide complementary descriptions of behavioral task performance. Descriptive statistics summarize aggregate magnitude and dispersion, MFDFA characterizes scale-dependent fluctuation structure, and RQA characterizes recurrence and stability in reconstructed behavioral state space. This layered approach supports a perception-action interpretation of behavior as an evolving temporal process rather than a set of isolated outcomes.
-

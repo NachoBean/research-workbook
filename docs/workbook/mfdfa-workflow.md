@@ -89,7 +89,7 @@ Record q choices.
 | Was q = 0 handled correctly? |  |
 | Rationale |  |
 
-Recommended teaching start:
+Recommended starting range:
 
 ```text
 q = -5 to +5
@@ -240,4 +240,3 @@ Before reporting, confirm:
 ```text
 MFDFA was used to examine the scale-dependent organization of fluctuations in [signal]. The analysis used scales from [minimum scale] to [maximum scale], q values from [minimum q] to [maximum q], and polynomial detrending order [m]. We inspected the q-order fluctuation functions, h(q), tau(q), and the multifractal spectrum f(alpha). The results suggested [brief result], which was interpreted cautiously as evidence of [uniform/heterogeneous] fluctuation scaling in the context of [task].
 ```
-

@@ -2,7 +2,7 @@
 
 ## Why This Chapter Exists
 
-This workbook uses descriptive statistics, MFDFA, and RQA to study behavioral task data. Before those methods can be interpreted well, the reader needs a conceptual model of what behavior is.
+This guide uses descriptive statistics, MFDFA, and RQA to study behavioral task data. Before those methods can be interpreted well, the reader needs a conceptual model of what behavior is.
 
 A simple but limited model treats behavior as a sequence:
 
@@ -14,7 +14,7 @@ That model can be useful for some research questions, especially when the outcom
 
 Eye movements, head movements, postural adjustments, hand movements, and response timing are not merely leftovers after cognition has happened. They are part of how the participant samples information, maintains stability, adapts to task constraints, and produces action.
 
-The purpose of this chapter is to give the workbook one coherent foundation:
+The purpose of this chapter is to give the guide one coherent foundation:
 
 > Behavior during a task is an evolving perception-action process. Observed movement, gaze, and response data are traces of how the person remains coupled to the task over time.
 
@@ -82,7 +82,7 @@ The important claim is not that every movement has a single cause. The important
 
 ## Three Kinds Of Behavioral Trace
 
-The workbook will often distinguish response-time, eye-movement, and body-movement data.
+The guide will often distinguish response-time, eye-movement, and body-movement data.
 
 ### Response Times
 
@@ -174,7 +174,7 @@ Participant B might show long quiet periods interrupted by sudden bursts.
 
 Their descriptive statistics could look similar, but their task dynamics are very different.
 
-This is why the workbook uses methods that preserve temporal structure.
+This is why the guide uses methods that preserve temporal structure.
 
 ## How The Three Analysis Families Fit
 
@@ -291,11 +291,10 @@ More cautious version:
 
 ## Key References To Build From
 
-The workbook will develop citations gradually, but this chapter is primarily informed by:
+This chapter is primarily informed by:
 
 - Gibson's ecological approach to perception and affordances.
 - Dynamical and coordination-based approaches to behavior.
 - State-space reconstruction and nonlinear time-series analysis.
 - Recurrence plot and RQA methods.
 - Multiscale approaches to behavioral variability.
-

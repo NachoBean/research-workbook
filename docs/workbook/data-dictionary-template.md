@@ -1,6 +1,6 @@
 # Data Dictionary Template
 
-Use this template to map a dataset onto the workbook workflow.
+Use this template to map a dataset onto the analysis workflow.
 
 | Concept | Example Column | Your Column | Required? | Notes |
 |---|---|---|---|---|
@@ -15,4 +15,3 @@ Use this template to map a dataset onto the workbook workflow.
 | Fixation duration | fixation_duration_ms |  | If analyzing fixations | Event-level eye metric. |
 | Saccade amplitude | saccade_amplitude |  | If analyzing saccades | Specify units. |
 | Body movement | movement_magnitude |  | If analyzing movement | Define how computed. |
-

@@ -64,7 +64,7 @@ That means the amount of movement was similar, but the organization of movement 
 
 ## Same Mean, Different Dynamics
 
-This is one of the most important teaching examples.
+This is one of the most important conceptual examples.
 
 Imagine two body-movement series.
 
@@ -295,4 +295,3 @@ Beginner version:
 Research version:
 
 > The unified framework treats observed behavior as a temporally organized trace of perception-action engagement. Descriptive statistics provide aggregate summaries, MFDFA estimates scale-dependent fluctuation organization, and RQA quantifies recurrent state structure. Together, these methods support a layered account of how behavior unfolds during task performance.
-

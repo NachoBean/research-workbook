@@ -1,6 +1,6 @@
 # Citation Notes
 
-This file will track sources used to support the workbook.
+This page tracks sources used to support the guide.
 
 Citation categories:
 
@@ -11,4 +11,3 @@ Citation categories:
 - Perception-action theory.
 - Eye movement and response-time dynamics.
 - Software packages.
-

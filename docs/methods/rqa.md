@@ -4,7 +4,7 @@
 
 Recurrence quantification analysis, or RQA, is used to study how a time-evolving system returns to similar states.
 
-In this workbook, RQA answers:
+In this guide, RQA answers:
 
 > Does the behavioral system revisit, repeat, stabilize, or transition between states during the task?
 
@@ -608,11 +608,10 @@ Body-movement:
 
 ## Interpretation Summary
 
-Use this short version for teaching:
+Short version:
 
 > RQA turns a time series into a map of when the system revisits similar states.
 
 Use this thesis-ready version:
 
 > RQA complements descriptive statistics and MFDFA by reconstructing behavior as a trajectory through state space and quantifying the recurrence, repetition, and stability of behavioral states over time.
-
